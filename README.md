@@ -15,6 +15,7 @@ Java 8 and has no runtime dependencies: no Maven, no ProtocolLib, no shaded libr
 - [Developer API](#developer-api)
 - [Testing strategy](#testing-strategy)
 - [Known limitations](#known-limitations)
+- [License](#license)
 
 ---
 
@@ -874,3 +875,8 @@ These are stated plainly rather than presented as working:
 - **Ban waves** delay automatic bans by design. A queued cheater stays online until the wave (mitigated).
 - **KillAura post-timing** relies on packet arrival times measured on the server. Connections that deliver packets
   in clumps produce no samples (rather than false ones), so a cheater on a very unstable connection can evade it.
+
+## License
+
+Wasabi is free software under the [GNU General Public License v3.0](LICENSE). You may use, study, change and
+share it; if you distribute a modified version, you must release its source under the same license.
