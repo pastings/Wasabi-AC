@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="384" viewBox="0 0 600 384" role="img" aria-label="Windows of fighting until the first flag">
+<rect x="0.5" y="0.5" width="599" height="383" rx="8" fill="#ffffff" stroke="#e6e6e6"/>
+<text x="20" y="30" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#191919">Windows of fighting until the first flag</text>
+<text x="20" y="50" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666">Caught cheaters, v3 features; one window = 2.0 s of combat</text>
+<rect x="56" y="61" width="10" height="10" rx="2" fill="#257de0"/><text x="71" y="70" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">evidence</text>
+<rect x="142" y="61" width="10" height="10" rx="2" fill="#f47230"/><text x="157" y="70" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">2-of-4 rule</text>
+<line x1="56" y1="324.0" x2="576.0" y2="324.0" stroke="#bdbdbd"/>
+<text x="48.0" y="328.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">0</text>
+<line x1="56" y1="264.0" x2="576.0" y2="264.0" stroke="#e6e6e6"/>
+<text x="48.0" y="268.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">95</text>
+<line x1="56" y1="204.0" x2="576.0" y2="204.0" stroke="#e6e6e6"/>
+<text x="48.0" y="208.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">190</text>
+<line x1="56" y1="144.0" x2="576.0" y2="144.0" stroke="#e6e6e6"/>
+<text x="48.0" y="148.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">285</text>
+<line x1="56" y1="84.0" x2="576.0" y2="84.0" stroke="#e6e6e6"/>
+<text x="48.0" y="88.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">380</text>
+<text x="82.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">1</text>
+<path d="M111.0 324.0V218.7Q111.0 214.7 115.0 214.7H128.0Q132.0 214.7 132.0 218.7V324.0Z" fill="#257de0"/>
+<path d="M134.0 324.0V92.4Q134.0 88.4 138.0 88.4H151.0Q155.0 88.4 155.0 92.4V324.0Z" fill="#f47230"/>
+<text x="134.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">2</text>
+<path d="M163.0 324.0V208.0Q163.0 204.0 167.0 204.0H180.0Q184.0 204.0 184.0 208.0V324.0Z" fill="#257de0"/>
+<path d="M186.0 324.0V309.7Q186.0 305.7 190.0 305.7H203.0Q207.0 305.7 207.0 309.7V324.0Z" fill="#f47230"/>
+<text x="186.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">3</text>
+<path d="M215.0 324.0V298.3Q215.0 294.3 219.0 294.3H232.0Q236.0 294.3 236.0 298.3V324.0Z" fill="#257de0"/>
+<path d="M238.0 324.0V317.9Q238.0 313.9 242.0 313.9H255.0Q259.0 313.9 259.0 317.9V324.0Z" fill="#f47230"/>
+<text x="238.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">4</text>
+<path d="M267.0 324.0V320.5Q267.0 317.1 270.5 317.1H284.5Q288.0 317.1 288.0 320.5V324.0Z" fill="#257de0"/>
+<path d="M290.0 324.0V321.8Q290.0 319.6 292.2 319.6H308.8Q311.0 319.6 311.0 321.8V324.0Z" fill="#f47230"/>
+<text x="290.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">5</text>
+<path d="M319.0 324.0V321.8Q319.0 319.6 321.2 319.6H337.8Q340.0 319.6 340.0 321.8V324.0Z" fill="#257de0"/>
+<path d="M342.0 324.0V322.4Q342.0 320.8 343.6 320.8H361.4Q363.0 320.8 363.0 322.4V324.0Z" fill="#f47230"/>
+<text x="342.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">6</text>
+<path d="M371.0 324.0V323.1Q371.0 322.1 371.9 322.1H391.1Q392.0 322.1 392.0 323.1V324.0Z" fill="#257de0"/>
+<path d="M394.0 324.0V322.4Q394.0 320.8 395.6 320.8H413.4Q415.0 320.8 415.0 322.4V324.0Z" fill="#f47230"/>
+<text x="394.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">7</text>
+<path d="M423.0 324.0V323.4Q423.0 322.7 423.6 322.7H443.4Q444.0 322.7 444.0 323.4V324.0Z" fill="#257de0"/>
+<text x="446.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">8</text>
+<path d="M475.0 324.0V323.7Q475.0 323.4 475.3 323.4H495.7Q496.0 323.4 496.0 323.7V324.0Z" fill="#257de0"/>
+<text x="498.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">9</text>
+<path d="M527.0 324.0V321.8Q527.0 319.6 529.2 319.6H545.8Q548.0 319.6 548.0 321.8V324.0Z" fill="#257de0"/>
+<path d="M550.0 324.0V321.8Q550.0 319.6 552.2 319.6H568.8Q571.0 319.6 571.0 321.8V324.0Z" fill="#f47230"/>
+<text x="550.0" y="340.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#666666">10+</text>
+<text x="316.0" y="368.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">Windows until flagged</text>
+</svg>
