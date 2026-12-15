@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="730" viewBox="0 0 710 730" role="img" aria-label="Cheaters caught per family (unseen players, 3 seeds)">
+<rect x="0.5" y="0.5" width="709" height="729" rx="8" fill="#ffffff" stroke="#e6e6e6"/>
+<text x="20" y="30" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#191919">Cheaters caught per family (unseen players, 3 seeds)</text>
+<text x="20" y="50" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666">Honest thresholds; 0 legit players allowed</text>
+<rect x="20" y="65" width="10" height="10" rx="2" fill="#257de0"/><text x="35" y="74" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">v3 + evidence</text>
+<rect x="141" y="65" width="10" height="10" rx="2" fill="#f47230"/><text x="156" y="74" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">v3 + 2-of-4 rule</text>
+<rect x="283" y="65" width="10" height="10" rx="2" fill="#00b894"/><text x="298" y="74" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">v2 + 2-of-4 rule</text>
+<line x1="190.0" y1="86" x2="190.0" y2="690" stroke="#bdbdbd" stroke-width="1"/>
+<text x="190.0" y="706.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">0%</text>
+<line x1="297.5" y1="86" x2="297.5" y2="690" stroke="#e6e6e6" stroke-width="1"/>
+<text x="297.5" y="706.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">25%</text>
+<line x1="405.0" y1="86" x2="405.0" y2="690" stroke="#e6e6e6" stroke-width="1"/>
+<text x="405.0" y="706.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">50%</text>
+<line x1="512.5" y1="86" x2="512.5" y2="690" stroke="#e6e6e6" stroke-width="1"/>
+<text x="512.5" y="706.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">75%</text>
+<line x1="620.0" y1="86" x2="620.0" y2="690" stroke="#e6e6e6" stroke-width="1"/>
+<text x="620.0" y="706.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">100%</text>
+<text x="180.0" y="119.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">snap KillAura</text>
+<path d="M190.0 96.0H604.1Q608.1 96.0 608.1 100.0V103.7Q608.1 107.7 604.1 107.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 109.7H604.1Q608.1 109.7 608.1 113.7V117.3Q608.1 121.3 604.1 121.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 123.3H616.0Q620.0 123.3 620.0 127.3V131.0Q620.0 135.0 616.0 135.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="165.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">lock KillAura</text>
+<path d="M190.0 142.0H616.0Q620.0 142.0 620.0 146.0V149.7Q620.0 153.7 616.0 153.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 155.7H616.0Q620.0 155.7 620.0 159.7V163.3Q620.0 167.3 616.0 167.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 169.3H616.0Q620.0 169.3 620.0 173.3V177.0Q620.0 181.0 616.0 181.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="211.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">smooth aimbot</text>
+<path d="M190.0 188.0H616.0Q620.0 188.0 620.0 192.0V195.7Q620.0 199.7 616.0 199.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 201.7H616.0Q620.0 201.7 620.0 205.7V209.3Q620.0 213.3 616.0 213.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 215.3H616.0Q620.0 215.3 620.0 219.3V223.0Q620.0 227.0 616.0 227.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="257.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">speed-capped rotations</text>
+<path d="M190.0 234.0H616.0Q620.0 234.0 620.0 238.0V241.7Q620.0 245.7 616.0 245.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 247.7H616.0Q620.0 247.7 620.0 251.7V255.3Q620.0 259.3 616.0 259.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 261.3H616.0Q620.0 261.3 620.0 265.3V269.0Q620.0 273.0 616.0 273.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="303.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">randomiser-table rotations</text>
+<path d="M190.0 280.0H616.0Q620.0 280.0 620.0 284.0V287.7Q620.0 291.7 616.0 291.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 293.7H616.0Q620.0 293.7 620.0 297.7V301.3Q620.0 305.3 616.0 305.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 307.3H616.0Q620.0 307.3 620.0 311.3V315.0Q620.0 319.0 616.0 319.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="349.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">rounded rotations</text>
+<path d="M190.0 326.0H616.0Q620.0 326.0 620.0 330.0V333.7Q620.0 337.7 616.0 337.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 339.7H616.0Q620.0 339.7 620.0 343.7V347.3Q620.0 351.3 616.0 351.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 353.3H616.0Q620.0 353.3 620.0 357.3V361.0Q620.0 365.0 616.0 365.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="395.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">jitter rotations</text>
+<path d="M190.0 372.0H616.0Q620.0 372.0 620.0 376.0V379.7Q620.0 383.7 616.0 383.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 385.7H616.0Q620.0 385.7 620.0 389.7V393.3Q620.0 397.3 616.0 397.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 399.3H616.0Q620.0 399.3 620.0 403.3V407.0Q620.0 411.0 616.0 411.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="441.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">eased rotations</text>
+<path d="M190.0 418.0H616.0Q620.0 418.0 620.0 422.0V425.7Q620.0 429.7 616.0 429.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 431.7H616.0Q620.0 431.7 620.0 435.7V439.3Q620.0 443.3 616.0 443.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 445.3H616.0Q620.0 445.3 620.0 449.3V453.0Q620.0 457.0 616.0 457.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="487.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">bezier-curve rotations</text>
+<path d="M190.0 464.0H616.0Q620.0 464.0 620.0 468.0V471.7Q620.0 475.7 616.0 475.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 477.7H616.0Q620.0 477.7 620.0 481.7V485.3Q620.0 489.3 616.0 489.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 491.3H616.0Q620.0 491.3 620.0 495.3V499.0Q620.0 503.0 616.0 503.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="533.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">multipoint aim</text>
+<path d="M190.0 510.0H616.0Q620.0 510.0 620.0 514.0V517.7Q620.0 521.7 616.0 521.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 523.7H616.0Q620.0 523.7 620.0 527.7V531.3Q620.0 535.3 616.0 535.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 537.3H616.0Q620.0 537.3 620.0 541.3V545.0Q620.0 549.0 616.0 549.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="579.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">humanised aimbot</text>
+<path d="M190.0 556.0H472.7Q476.7 556.0 476.7 560.0V563.7Q476.7 567.7 472.7 567.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 569.7H472.7Q476.7 569.7 476.7 573.7V577.3Q476.7 581.3 472.7 581.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 583.3H424.9Q428.9 583.3 428.9 587.3V591.0Q428.9 595.0 424.9 595.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="625.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">aim assist</text>
+<path d="M190.0 602.0H604.1Q608.1 602.0 608.1 606.0V609.7Q608.1 613.7 604.1 613.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 615.7H616.0Q620.0 615.7 620.0 619.7V623.3Q620.0 627.3 616.0 627.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 629.3H604.1Q608.1 629.3 608.1 633.3V637.0Q608.1 641.0 604.1 641.0H190.0Z" fill="#00b894"/>
+<text x="180.0" y="671.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">autoclicker only (human aim)</text>
+<path d="M190.0 648.0H460.7Q464.7 648.0 464.7 652.0V655.7Q464.7 659.7 460.7 659.7H190.0Z" fill="#257de0"/>
+<path d="M190.0 661.7H460.7Q464.7 661.7 464.7 665.7V669.3Q464.7 673.3 460.7 673.3H190.0Z" fill="#f47230"/>
+<path d="M190.0 675.3H269.6Q273.6 675.3 273.6 679.3V683.0Q273.6 687.0 269.6 687.0H190.0Z" fill="#00b894"/>
+</svg>

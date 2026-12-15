@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="462" viewBox="0 0 710 462" role="img" aria-label="Feature importance (top 15 of 41)">
+<rect x="0.5" y="0.5" width="709" height="461" rx="8" fill="#ffffff" stroke="#e6e6e6"/>
+<text x="20" y="30" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#191919">Feature importance (top 15 of 41)</text>
+<text x="20" y="50" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666">Share of total split gain, model trained on seed 101</text>
+<line x1="190.0" y1="86" x2="190.0" y2="422" stroke="#bdbdbd" stroke-width="1"/>
+<text x="190.0" y="438.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">0%</text>
+<line x1="297.5" y1="86" x2="297.5" y2="422" stroke="#e6e6e6" stroke-width="1"/>
+<text x="297.5" y="438.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">8%</text>
+<line x1="405.0" y1="86" x2="405.0" y2="422" stroke="#e6e6e6" stroke-width="1"/>
+<text x="405.0" y="438.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">15%</text>
+<line x1="512.5" y1="86" x2="512.5" y2="422" stroke="#e6e6e6" stroke-width="1"/>
+<text x="512.5" y="438.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">23%</text>
+<line x1="620.0" y1="86" x2="620.0" y2="422" stroke="#e6e6e6" stroke-width="1"/>
+<text x="620.0" y="438.0" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">30%</text>
+<text x="180.0" y="107.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">pitchless_turns</text>
+<path d="M190.0 96.0H520.6Q524.6 96.0 524.6 100.0V106.0Q524.6 110.0 520.6 110.0H190.0Z" fill="#257de0"/>
+<text x="530.6" y="107.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">23%</text>
+<text x="180.0" y="129.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">yaw_jerk</text>
+<path d="M190.0 118.0H491.8Q495.8 118.0 495.8 122.0V128.0Q495.8 132.0 491.8 132.0H190.0Z" fill="#257de0"/>
+<text x="501.8" y="129.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">21%</text>
+<text x="180.0" y="151.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">click_hist_kurtosis</text>
+<path d="M190.0 140.0H351.3Q355.3 140.0 355.3 144.0V150.0Q355.3 154.0 351.3 154.0H190.0Z" fill="#257de0"/>
+<text x="361.3" y="151.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">12%</text>
+<text x="180.0" y="173.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">reaction_delay</text>
+<path d="M190.0 162.0H318.2Q322.2 162.0 322.2 166.0V172.0Q322.2 176.0 318.2 176.0H190.0Z" fill="#257de0"/>
+<text x="328.2" y="173.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">9%</text>
+<text x="180.0" y="195.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">click_hist_cv</text>
+<path d="M190.0 184.0H265.6Q269.6 184.0 269.6 188.0V194.0Q269.6 198.0 265.6 198.0H190.0Z" fill="#257de0"/>
+<text x="275.6" y="195.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">6%</text>
+<text x="180.0" y="217.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">yaw_accel</text>
+<path d="M190.0 206.0H245.9Q249.9 206.0 249.9 210.0V216.0Q249.9 220.0 245.9 220.0H190.0Z" fill="#257de0"/>
+<text x="255.9" y="217.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">4%</text>
+<text x="180.0" y="239.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">pitch_error</text>
+<path d="M190.0 228.0H229.3Q233.3 228.0 233.3 232.0V238.0Q233.3 242.0 229.3 242.0H190.0Z" fill="#257de0"/>
+<text x="239.3" y="239.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">3%</text>
+<text x="180.0" y="261.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">cps</text>
+<path d="M190.0 250.0H226.8Q230.8 250.0 230.8 254.0V260.0Q230.8 264.0 226.8 264.0H190.0Z" fill="#257de0"/>
+<text x="236.8" y="261.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">3%</text>
+<text x="180.0" y="283.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">click_hist_entropy</text>
+<path d="M190.0 272.0H218.9Q222.9 272.0 222.9 276.0V282.0Q222.9 286.0 218.9 286.0H190.0Z" fill="#257de0"/>
+<text x="228.9" y="283.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">2%</text>
+<text x="180.0" y="305.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">smooth_ratio_cv</text>
+<path d="M190.0 294.0H214.7Q218.7 294.0 218.7 298.0V304.0Q218.7 308.0 214.7 308.0H190.0Z" fill="#257de0"/>
+<text x="224.7" y="305.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">2%</text>
+<text x="180.0" y="327.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">yaw_speed_cv</text>
+<path d="M190.0 316.0H211.8Q215.8 316.0 215.8 320.0V326.0Q215.8 330.0 211.8 330.0H190.0Z" fill="#257de0"/>
+<text x="221.8" y="327.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">2%</text>
+<text x="180.0" y="349.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">yaw_off_grid</text>
+<path d="M190.0 338.0H208.4Q212.4 338.0 212.4 342.0V348.0Q212.4 352.0 208.4 352.0H190.0Z" fill="#257de0"/>
+<text x="218.4" y="349.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">2%</text>
+<text x="180.0" y="371.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">aim_error_sd</text>
+<path d="M190.0 360.0H207.5Q211.5 360.0 211.5 364.0V370.0Q211.5 374.0 207.5 374.0H190.0Z" fill="#257de0"/>
+<text x="217.5" y="371.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">1%</text>
+<text x="180.0" y="393.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">turn_size_pattern</text>
+<path d="M190.0 382.0H206.6Q210.6 382.0 210.6 386.0V392.0Q210.6 396.0 206.6 396.0H190.0Z" fill="#257de0"/>
+<text x="216.6" y="393.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">1%</text>
+<text x="180.0" y="415.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">click_hist_skew</text>
+<path d="M190.0 404.0H198.4Q202.4 404.0 202.4 408.0V414.0Q202.4 418.0 198.4 418.0H190.0Z" fill="#257de0"/>
+<text x="208.4" y="415.0" text-anchor="start" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#666666">1%</text>
+</svg>
